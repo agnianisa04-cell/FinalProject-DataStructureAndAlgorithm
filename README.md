@@ -1,4 +1,4 @@
-# DSA Library (Final Project - Algoritma dan Struktur Data)
+# DSA Library (Final Project - Data Structure and Algorithms)
 
 A simple Java library implementing basic data structures and algorithms—developed over the course of a semester—complete with demo programs for testing.
 
